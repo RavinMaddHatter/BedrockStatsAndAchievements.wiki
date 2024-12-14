@@ -1,4 +1,7 @@
 The amount of detail tracked is pretty high, but the categories tracked are below:
+
+All of these are displayable scoreboards using the /scoreboards commands.
+
 Category | Description | Details 
 --- | --- | ---
 Blocks Broken | An account of every block you broke, each time a block is broken by the player it shows up in this list | total and per block type
