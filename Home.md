@@ -1,0 +1,1 @@
+Welcome to bedrock stats tracker and Achievement . this is a 3rd party customer achievements pack for Minecraft bedrock edition. If you do not use bedrock this will not work for you. not ever achievement or advancement is working. if you want to make one work it is up to you to add the code and submit a Pull Request. 
