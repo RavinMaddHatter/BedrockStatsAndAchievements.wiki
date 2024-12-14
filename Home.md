@@ -2,5 +2,7 @@ Welcome to bedrock stats tracker and Achievement . this is a 3rd party customer 
 
 The logic to trigger these may be slightly different than normally in minecraft. for the list of supported things see the links below.
 [Achievements](https://github.com/RavinMaddHatter/BedrockStatsTracker/wiki/Achievments)
+
 [Advancements](https://github.com/RavinMaddHatter/BedrockStatsTracker/wiki/Advancements) (JAVA's achievments)
+
 [Custom](https://github.com/RavinMaddHatter/BedrockStatsTracker/wiki/Custom) (Our own achievments)
