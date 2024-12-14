@@ -13,4 +13,4 @@ Redstone interactions | An account of how many buttons, levers, pressure plates 
 Portals Traveled | Number of times you have changed dimensions | to where and total  
 Items Fired | Number of times you have fired various weapons | Total and per weapon
 Play Time | Total play time | in minutes and days
-Trave | Distance traveled in overworld or furthest by pearl | overworld or by pearl
+Travel | Distance traveled in overworld or furthest by pearl | overworld or by pearl
